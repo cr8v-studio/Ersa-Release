@@ -5,16 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Ersa</title>
     <item>
       <title>Ersa 0.1.2</title>
-      <sparkle:version>366</sparkle:version>
+      <sparkle:version>436</sparkle:version>
       <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Video can resume automatically after a long wait for missing verified data.
-Watch can open an unchanged selected file after the download folder's dates change.</description>
-      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-366-Recipient-Relink.zip":"e671a060dcd212416cd439cf881513e6de337eb1d98296dafb9ef3f0ced2e0e1","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"366","embeddedVLCKitSHA256":"4df8c3e99580e564d0ee5b27664bb39cd48608c61a57a8cb93c8382bc05ea7a4","releaseArchive":"Ersa-366.zip","releaseArchiveSHA256":"daae92887d066c27bc6c4a1d3b4d87bc6b05abd24868ad74a250f60f281262ea","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
-      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-366/Ersa-366.zip" length="25754664" type="application/octet-stream" sparkle:edSignature="gjBECt0oI5YJ6WHOWt0CVQz7SuEWjAe2ffcfgyGZYldsqJb/8xbxUhAXJE3l2YfyuzxE8X0acO+6/9514lebBA=="></enclosure>
+      <description sparkle:format="plain-text">Work with several downloads and uploads at once, keep your queue between launches, and set speed limits for individual tasks. Playback controls and torrent import messages are clearer.</description>
+      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-436-Recipient-Relink.zip":"6ef39ce2aeff5ca5ef247df1bc44e528d0a6c4c0d8dc4b559ac3d4a5380c4989","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"436","embeddedVLCKitSHA256":"5e0e552942f2a39c386cad381c5e4d523d98a4bab7c4c274bc12daa2c2537868","releaseArchive":"Ersa-436.zip","releaseArchiveSHA256":"0c56998880fa769c853971bc6d9bd233fa1ad4ef16dc54253150782dbdfe98e8","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
+      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-436/Ersa-436.zip" length="26161450" type="application/octet-stream" sparkle:edSignature="skjcaP7UaWmj1VoUH5HgfIS3LTSXjoujFisfP/KilkAiACEeJs64k81t5EFffxpDKIQpwgu26t+cBnOiN/LMBQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: lkPfMQ+X+ctd1mCc2PlMRKADNULZdiBPSJ2LTRU6Nz8hLi6xjYDBzyesRcY60q5bDjehPQNpT2JBqq6bQCsbBg==
-length: 2313
+edSignature: 39zT4kDJHiGmUILYIpktaygebFlVb6yEHdj9MXIPXI1jPC7ZlW9OmbQ5qrhUsm/qqnmYtks9fVQdMj6qQ/6ZDw==
+length: 2338
 -->
