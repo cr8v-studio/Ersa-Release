@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
   <channel>
     <title>Ersa</title>
     <item>
-      <title>Ersa 0.1.2</title>
-      <sparkle:version>439</sparkle:version>
-      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <title>Ersa 0.2.0</title>
+      <sparkle:version>500</sparkle:version>
+      <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Improves torrent and magnet downloads, including concurrent transfers and compatible hybrid torrents. Adds connection and discovery settings, with local peer discovery off by default, and improves shutdown while transfers are active.</description>
-      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-439-Recipient-Relink.zip":"8227c266a4ba262a9607ab8c0e448ea31b4d8fcc403651be0a4de72e1d5f8120","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"439","embeddedVLCKitSHA256":"b323a6fa1725d0d4d041ebe8da90e281cc55bf14da9dc2993deb57d8e0088711","releaseArchive":"Ersa-439.zip","releaseArchiveSHA256":"195a069954e595d12bc32fccae5fd9829423ce7a3f6808b3fefd0bc12df24705","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
-      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-439/Ersa-439.zip" length="26215067" type="application/octet-stream" sparkle:edSignature="o3HzgzkBkFi57Cd6RqASWWGBug7ReizOqds+3i4HHJkVoMczOU0Dhojoxq9Sfw8RqIckHBKPVqsVLo3btXQTDQ=="></enclosure>
+      <description sparkle:format="plain-text">Ersa 0.2.0 clean rebuild: new libtorrent core with fast shutdown and VPN interface binding, watch-while-downloading HTTP Range streaming with buffered timeline and floating macOS 27 Liquid Glass Player HUD, redesigned native Transfers window, Inspector, Settings, and full Russian localization.</description>
+      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-500-Recipient-Relink.zip":"22f3a4ebd980adae0420b1626a8fb2774fbba4e941d227f6c16e7bc0b1671378","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"500","embeddedVLCKitSHA256":"9105075404ced9db9c9a1bfc29ee172118c91485f3f33b024f61851e4faf6acf","releaseArchive":"Ersa-500.zip","releaseArchiveSHA256":"01c0ddac0cf10ac383826e9eee320c852c32896fca9c1b7eb6f7792dbd2dc107","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
+      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-500/Ersa-500.zip" length="24575528" type="application/octet-stream" sparkle:edSignature="SMY/pI80Qt4sg6UZwnWmJa72cU83RNLV6jBvbbeHrs1334UBr+w2v/mdPonNTBW3kUDVzyySMFV4fcULkMA1Ag=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: PAie7ZJSl7rcCWf+XuTZMKuTa/NolYmjUdqIOiDskjM3eFrc3rsEQFZWgQAdXMzmm0vDqPaw8+TKlFuzwDR+Bw==
-length: 2387
+edSignature: AIqNu2SkXAYVfPYvH67eBgDeeygMYMH5Kyw9hnDwmbOh2edlT/qLn+fu043Y9L2bzniSsZpLZXHQDY6BZzZVCQ==
+length: 2448
 -->
