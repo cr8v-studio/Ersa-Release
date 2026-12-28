@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Ersa</title>
     <item>
       <title>Ersa 0.2.0</title>
-      <sparkle:version>505</sparkle:version>
+      <sparkle:version>506</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Ersa 0.2.0 (build 505): Added opt-in privacy-safe background download completion notifications (generic title and body without file names or hashes, Settings toggle with System Settings recovery when denied) and a Liquid Glass Dock icon indicator showing live download/upload speed, aggregate progress bar, and Snail speed-limit badge with configurable modes in Settings -&gt; General.</description>
-      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-505-Recipient-Relink.zip":"70e184f3e8864d751fed0cf67b1d2c634534d4100328ba68f87d15771d1a6c65","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"505","embeddedVLCKitSHA256":"eaaf534cd92f54481c3422b6b275f560e0c57b46ada3c6dd9567c3470aac39b8","releaseArchive":"Ersa-505.zip","releaseArchiveSHA256":"2e15d36d5103b0da57f5434fc9dea51bd5b6c211ebafc8f7e24172f6f40c4843","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
-      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-505/Ersa-505.zip" length="24906634" type="application/octet-stream" sparkle:edSignature="1Zanuq/6r0Q7/WgJpy6jJAKqyKpJSptzHsS75F1TeHidxIBBQAZAayDH+f8zui4EXMw1e7Vqrz0FpJYlRwmmBw=="></enclosure>
+      <description sparkle:format="plain-text">Ersa 0.2.0 (build 506): Redesigned macOS Native Style B interface across Transfers, floating Liquid Glass Inspector, Add/Magnet/Remove sheets, 5-tab Settings, Help, and Quit confirmation, with full Light and Dark adaptive Video and Audio Player HUDs, compact 480x360 video and 536x254 audio layouts, and upgraded Liquid Glass Dock speed/progress chips.</description>
+      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-506-Recipient-Relink.zip":"f7a0b3ad65793a2d5c30d005f6887ec216b58308382ebaa65ba79614081eefe6","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"506","embeddedVLCKitSHA256":"c569e3f1b8a12d9d003fbb0237cdaa7d0e960ae2abbf2e0a92882937f3671494","releaseArchive":"Ersa-506.zip","releaseArchiveSHA256":"f418d4893051dcf3a1ebea8ead205f982e056e056790cc87918a9132e7c26f93","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
+      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-506/Ersa-506.zip" length="25187093" type="application/octet-stream" sparkle:edSignature="rukk47BbtVoKTUTZ1kr0vH19XxEMevJDtghS85OmA1Ml1lDTwgyd2mrgTpkkLZOhAb8uBdNUXew0WvWB+7RsBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: New2lXuv9UrITwPwq+hxBMeQLb0LFQc5uqgu2fS9Z8zV/5DPaMljnbGd6zxWUlLDGR1tOwvJOJWyhMG/55tCCw==
-length: 2539
+edSignature: uHwVSrxOVmjz/LYx3HtW5Oxzqm2SUl1Jr1XU54TXdCpLqVieFKYU9XBjMs/EuHN9STBzTgAv+sF1Is8UjxcZDA==
+length: 2506
 -->
