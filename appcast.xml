@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Ersa</title>
     <item>
       <title>Ersa 0.2.0</title>
-      <sparkle:version>504</sparkle:version>
+      <sparkle:version>505</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Ersa 0.2.0 (build 504): Polished UI contrast, narrow window layout, and interactive controls across Transfers, Inspector, Settings, and Help. Fixed active row badge readability, narrow filter wrapping, Speed popover slider ticks, Network port label, and Player top-bar alignment. Fixed speed cycling (1x to 2x and back), HUD and popover hover states, Audio Mini-Player layout and Float on Top shortcut, playback Retry, v2 magnet copy, and localizations.</description>
-      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-504-Recipient-Relink.zip":"0150fe5a569ec04835696cf7afcfff5acffe953e89ce0825727ddc24dadfe6de","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"504","embeddedVLCKitSHA256":"7b959244efaae80240bbb2a21740978ee06b65c3faff2346cb85aa1fe739bd2f","releaseArchive":"Ersa-504.zip","releaseArchiveSHA256":"7e5e236d36dab14e1d22755cf14cd664cc3c486a3faa27ff681e47fc52a19a75","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
-      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-504/Ersa-504.zip" length="24869992" type="application/octet-stream" sparkle:edSignature="nHKjbhu4GnN48cQV0qP+jVxXORavkcpUObTWuwSasbbafgyPNX9lJa5AI5dAOPAETbTirT3vsvjQrfQFlQxJBw=="></enclosure>
+      <description sparkle:format="plain-text">Ersa 0.2.0 (build 505): Added opt-in privacy-safe background download completion notifications (generic title and body without file names or hashes, Settings toggle with System Settings recovery when denied) and a Liquid Glass Dock icon indicator showing live download/upload speed, aggregate progress bar, and Snail speed-limit badge with configurable modes in Settings -&gt; General.</description>
+      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-505-Recipient-Relink.zip":"70e184f3e8864d751fed0cf67b1d2c634534d4100328ba68f87d15771d1a6c65","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"505","embeddedVLCKitSHA256":"eaaf534cd92f54481c3422b6b275f560e0c57b46ada3c6dd9567c3470aac39b8","releaseArchive":"Ersa-505.zip","releaseArchiveSHA256":"2e15d36d5103b0da57f5434fc9dea51bd5b6c211ebafc8f7e24172f6f40c4843","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
+      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-505/Ersa-505.zip" length="24906634" type="application/octet-stream" sparkle:edSignature="1Zanuq/6r0Q7/WgJpy6jJAKqyKpJSptzHsS75F1TeHidxIBBQAZAayDH+f8zui4EXMw1e7Vqrz0FpJYlRwmmBw=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 0xOl9qWbtJhKq+gfPoFyJYHWhO7dYHgC+n5fQFbqRWePdLHisJYMGmPhFNU6Wg/4iZlg+bVLM99xK6jtXJ4NBw==
-length: 2607
+edSignature: New2lXuv9UrITwPwq+hxBMeQLb0LFQc5uqgu2fS9Z8zV/5DPaMljnbGd6zxWUlLDGR1tOwvJOJWyhMG/55tCCw==
+length: 2539
 -->
