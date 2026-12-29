@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Ersa</title>
     <item>
       <title>Ersa 0.2.0</title>
-      <sparkle:version>508</sparkle:version>
+      <sparkle:version>510</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">Ersa 0.2.0 (build 508): Polished top toolbar hover feedback across every button (including circular hover on the + Add menu chevron) and centered the Inspector (i) icon optically inside its Liquid Glass circle.</description>
-      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-508-Recipient-Relink.zip":"6e858571978cde2778a8239c93e2fe2e6871ef711c5a5bffdf631128ed55c280","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"508","embeddedVLCKitSHA256":"3745987dea416f865eb4b94fd4c2d39655de943d5136ec131fed065e574dc3c1","releaseArchive":"Ersa-508.zip","releaseArchiveSHA256":"a18ba82c5f329c83bc82cdfcedef2907d371f76b5b78317809e1d4cdcc9b360c","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
-      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-508/Ersa-508.zip" length="25193997" type="application/octet-stream" sparkle:edSignature="0/ejKC/WZM0TTlVfsHC2kJvBGXkx1L/QQyGpihinwE9xZyvDtgZ/lq6uxSkxcqzfWmI5Z4vbz2GBl2oudygJAg=="></enclosure>
+      <description sparkle:format="plain-text">Ersa 0.2.0 (build 510): Updated the Transfers list with edge-to-edge neutral row selection, outlined format symbols, anchored command tooltips, aligned Inspector speed limits, polished toolbar feedback, and hardened streaming shutdown and playback reliability.</description>
+      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-510-Recipient-Relink.zip":"f736d9dc90ec3ecc75b3189c4d54af29fcdc0b8a370d41473b8baab6f34c75f9","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"510","embeddedVLCKitSHA256":"150c71354dfe5b99062e910216a0ba716f8a70b0b84269a097ef3d07a348247d","releaseArchive":"Ersa-510.zip","releaseArchiveSHA256":"597448506db3ad9a3bed9a38b36a33ac63b578826bbee117201248429f4bece5","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
+      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-510/Ersa-510.zip" length="25322114" type="application/octet-stream" sparkle:edSignature="/d8cPDQ6Un1YhkieyloVRLQaQQTC/geZCOOfYM4pLIat5HIr0BUsd1e1MB1+b6aX6JVQK/Zlz9tqyBaE8wx1AQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: U7P98f+nKe6bCMNKdIW/WQGGfQmsdlaar4YXc2h3Guq0DE2dh7q0g22rikHsyMLBBvSesPJoibeXEJXp1isPAA==
-length: 2364
+edSignature: tdTPEwWNUFA/ej5pDAaIIo4PcQmxpaTW9pZr0dsnVo4EMny+zoDvy3hDI6JvfbB2qqqWHdvfBtKKCsJx3VvHDQ==
+length: 2414
 -->
