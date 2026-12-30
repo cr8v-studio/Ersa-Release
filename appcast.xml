@@ -5,15 +5,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <title>Ersa</title>
     <item>
       <title>Ersa 0.2.0</title>
-      <sparkle:version>514</sparkle:version>
+      <sparkle:version>515</sparkle:version>
       <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
-      <description sparkle:format="plain-text">The audio and video players now use a dark theme. Time previews stay visible while you scrub, and selected audio tracks and subtitles are easier to see. Settings tabs slide smoothly and the main toolbar is simpler. Error logs omit transfer identifiers. Local playback also handles startup failures more safely.</description>
-      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-514-Recipient-Relink.zip":"8a90fdef31642f6e408d967c1159a80fccc9b0f5feba405f93e04a879ca68469","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"514","embeddedVLCKitSHA256":"ccf619339dcf9119f942c3cb0263959452a0898a7678d44adca4c14cf33d13b4","releaseArchive":"Ersa-514.zip","releaseArchiveSHA256":"0e54399689f419678b214341a49522efb27a89cf2aa3e42be62171e698633ed0","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
-      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-514/Ersa-514.zip" length="25332286" type="application/octet-stream" sparkle:edSignature="81o4lszlrXO0ClrMxFileXlCiHybA3HFugLBP6Nrfiz4XiQ/V82rsQS/10wn5xS7l8Hp4Bz2nX/fj8y3SV8iAw=="></enclosure>
+      <description sparkle:format="plain-text">Review individual files before moving them to Trash. Ersa now respects your selection during batch imports and playback, remembers the download queue, and checks speed limits. This update also improves player recovery, keyboard controls, privacy information and translations in eight languages.</description>
+      <ersa:attachments>{"files":{"ERSA-OWN-CODE-LICENSE.txt":"f3f19b0251c359bac9b49a37f53da08c72eb951905cf11bf4d46b1b9f33f12ac","Ersa-515-Recipient-Relink.zip":"87b9a45bcb5256c577e7d06505b81b6b64f855868412670967f3468c53dfff07","VLCKit-3.7.2-VLC-3.0.23-Sources.zip":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2"},"vlckit":{"architecture":"arm64","build":"515","embeddedVLCKitSHA256":"8f1ae08c94c81ce2ac0e2ed862e372ec0158d5e482b4cf6cf7fcc3939bf73aef","releaseArchive":"Ersa-515.zip","releaseArchiveSHA256":"ac2b9194ba2724f7e3619c4f13aaef38eab94fe2c2bf5e66df69259f5c81c28e","sharedCodeBytes":36503424,"sharedCodeSHA256":"d99855a6a85da3de9ef5683287c0f7d91eeaf59368d4adef871ce2425fc1606d","sourceArchive":"VLCKit-3.7.2-VLC-3.0.23-Sources.zip","sourceArchiveSHA256":"667810a6f25584b96336bf9b66d4c2678f2b6edc04815f5d5e796a20214069e2","sourceBuild":"256","sourceFrameworkSHA256":"2eee142df1f22a686a61754357f012e867e6e14500d60472257a4956d96b6d33","sourceReleaseSHA256":"a38f712571a1c0fc20a05b5882710dade3590c9cd77ea14d76d7c11b5e441a77"}}</ersa:attachments>
+      <enclosure url="https://github.com/cr8v-studio/Ersa-Release/releases/download/build-515/Ersa-515.zip" length="25552008" type="application/octet-stream" sparkle:edSignature="zw78p9PI2JRLbv9Efkv9uUuPXJY2tXLNNvQKTYZFv8tXj5zAv+h/GSdIj2UcSPTC2NZwJ68+4bnBQBpXN9MfCQ=="></enclosure>
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: MS+nYYzq9KguaeXcx64r5XAJGKFNmXazkBzAfe+QME4TCS14oAeprJxY2RBEYKyrMUu+wzXIoPMnpuUwBDa7Dw==
-length: 2464
+edSignature: YbUSuP4aS+R2JwDPISbPiG1C05TkuhRk6n4y4FFN8fWhrc+1jOeciEKgYfwTv0Cp0fdhOfox0g2894NzvbpwAw==
+length: 2448
 -->
